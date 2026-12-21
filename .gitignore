@@ -1,0 +1,22 @@
+# api_key.txt
+# airwatch.db
+# collector.log
+# __pycache__/
+# email_password.txt
+# subscribers.txt
+# alerts.log
+# Secrets and private files: never upload these
+api_key.txt
+email_password.txt
+email_settings.py
+subscribers.txt
+
+# Logs
+*.log
+
+# Big EPA data files (too large for GitHub)
+*.csv
+*.zip
+
+# Python cache
+__pycache__/
